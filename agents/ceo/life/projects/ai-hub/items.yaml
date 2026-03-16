@@ -1,0 +1,36 @@
+facts:
+  - id: aihub-001
+    text: "AI-HUB monorepo has no git repository as of 2026-03-14"
+    source: codebase assessment
+    created: "2026-03-14"
+    status: active
+
+  - id: aihub-002
+    text: "ai-hub-ui package referenced in CLAUDE.md but missing from disk"
+    source: codebase assessment
+    created: "2026-03-14"
+    status: active
+
+  - id: aihub-003
+    text: ".env files contain real MongoDB Atlas and Redis Cloud credentials"
+    source: codebase assessment
+    created: "2026-03-14"
+    status: active
+
+  - id: aihub-004
+    text: "52 test files: 29 backend, 23 telegram-bot, 5 admin"
+    source: codebase assessment
+    created: "2026-03-14"
+    status: active
+
+  - id: aihub-005
+    text: "Both package-lock.json and yarn.lock exist — mixed package manager"
+    source: codebase assessment
+    created: "2026-03-14"
+    status: active
+
+  - id: aihub-006
+    text: "Board directive: do NOT use GitHub Actions CI/CD for AI-HUB"
+    source: board comment on CER-33 (2026-03-14)
+    created: "2026-03-14"
+    status: active

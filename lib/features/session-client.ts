@@ -1,0 +1,23 @@
+'use client'
+
+import type { Session } from '@/lib/features/auth'
+
+const SESSION_COOKIE_NAME = 'session'
+
+export function setWalletSessionCookie(walletAddress: string, userId: string) {
+  const session: Session = {
+    walletAddress,
+    userId,
+    authenticated: true,
+    expiresAt: Date.now() + 7 * 24 * 60 * 60 * 1000,
+  }
+
+  const value = encodeURIComponent(JSON.stringify(session))
+  const maxAge = 7 * 24 * 60 * 60
+  document.cookie = `${SESSION_COOKIE_NAME}=${value}; Path=/; Max-Age=${maxAge}; SameSite=Lax`
+}
+
+export function clearWalletSessionCookie() {
+  document.cookie = `${SESSION_COOKIE_NAME}=; Path=/; Max-Age=0; SameSite=Lax`
+}
+
